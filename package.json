@@ -42,7 +42,7 @@
   },
   "devDependencies": {
     "@types/node": "^22.20.7",
-    "better-auth": "^1.7.29",
+    "better-auth": "^1.7.30",
     "typescript": "^5.9.3",
     "vite": "^7.3.8",
     "vitest": "^5.1.1",
